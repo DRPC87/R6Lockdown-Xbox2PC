@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/mission.png" width="49%"> <img src="docs/screenshots/key_bindings.png" width="49%">
+  <img src="docs/mission.png" width="49%"> <img src="docs/key_bindings.png" width="49%">
 </p>
 
 > [!IMPORTANT]
