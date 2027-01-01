@@ -107,7 +107,6 @@ cd R6Lockdown-Xbox2PC
 
 ## Known issues
 
-- Night vision: while badly hurt, the weapon's sight sits slightly off the centre dot (also on the original game).
 - There is no Xbox Live or System Link play. No plans to support it.
 - Aim down sights toggle/hold may keep behaving like the previous setting after it's changed.
 
